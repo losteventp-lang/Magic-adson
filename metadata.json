@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft Bedrock Magic Add-on Maker",
+  "description": "Generate custom magic items with unique abilities for Minecraft Bedrock Edition. Export as .mcaddon files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
